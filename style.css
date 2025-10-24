@@ -1,0 +1,59 @@
+:root {
+	--background: #09161d;
+
+	--bit-on-yellow: #fcca46;
+	--bit-on-yellow-shadow: #b38f32;
+
+	--bit-on-green: #a1c181;
+	--bit-on-green-shadow: #6b8e5a;
+
+	--bit-on-orange: #fe7f2d;
+	--bit-on-orange-shadow: #b3471e;
+
+	--bit-off: #14364a;
+	--bit-off-shadow: #0d262f;
+}
+
+body,
+html {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+	width: 100%;
+
+	font-family: "Courier New", Courier, monospace;
+}
+
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: var(--background);
+	color: white;
+}
+
+.bit {
+	width: 80px;
+	height: 80px;
+	border: 2px solid var(--bit-off-shadow);
+	border-radius: 100%;
+	display: inline-block;
+	margin: 2px;
+	box-sizing: border-box;
+	background-color: var(--bit-off);
+}
+
+.bit.yellow.on {
+	border: 2px solid var(--bit-on-yellow-shadow);
+	background-color: var(--bit-on-yellow);
+}
+
+.bit.green.on {
+	border: 2px solid var(--bit-on-green-shadow);
+	background-color: var(--bit-on-green);
+}
+
+.bit.orange.on {
+	border: 2px solid var(--bit-on-orange-shadow);
+	background-color: var(--bit-on-orange);
+}
